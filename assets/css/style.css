@@ -1,0 +1,29 @@
+.yellow-hover:hover{
+
+    color: #ffcb04 !important;
+   
+} 
+
+/* main color */
+.yellow-alw{
+    color: #ffcb04 !important;
+    justify-content: center;
+}
+.icon-text{
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 8px;
+
+}
+.fa-globe{
+    gap: 8px;
+}
+
+.cus-gap-8{
+gap: 8px;
+
+}
+body{
+    background-color: black;
+}
