@@ -1,0 +1,179 @@
+.yellow-hover:hover{
+
+    color: #ffcb04 !important;
+   
+} 
+
+/* main color */
+.yellow-alw{
+    color: #ffcb04 !important;
+    justify-content: center;
+}
+.icon-text{
+    display: flex !important;
+    flex-direction: row !important;
+    align-items: center !important;
+    gap: 8px;
+
+}
+.fa-globe{
+    gap: 8px;
+    
+}
+
+.cus-gap-8{
+gap: 8px;
+
+}
+body{
+    background-color: black !important;
+}
+.exxen{
+    border: 2px solid white;
+
+}
+
+.login button{
+border: 2px solid white;
+border-radius: 20px;
+border-color: #858484;
+background-color:#616161;
+}
+.login button:hover{
+    background-color: #757575;
+}
+
+.b{
+border: 2px solid white;
+border-radius: 6px;
+margin-right: 20px;
+border-color: #757575;
+}
+
+.b:hover  {
+  
+
+   border: 2px solid #ffcb04;
+}
+.b:hover  .fa-globe{
+   color: #ffcb04 !important;  
+}
+.b:hover  span{
+   color: #ffcb04 !important;  
+}
+
+.register-box {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  margin-top: 20px;
+  border-radius: 6px;
+  justify-content: space-between;
+  margin: 0 16px;
+}
+
+
+.register-box input {
+  border: 2px solid;
+  border-color: #858484;
+  background: transparent;
+  padding: 8px 12px;
+  color: white;
+  border-radius: 6px;
+}
+
+
+.register-box input:focus {
+  outline: none;
+  box-shadow: 0 0 6px #ffcb04;
+}
+
+
+.register-btn {
+  background-color: #ffcb04;
+  border: 2px solid;
+  border-radius: 20px;
+  padding: 8px 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 20%;
+}
+
+input{
+    width: 40%;
+}
+.cus-container{
+    width: 100%;
+
+}
+
+ @media (max-width: 770px) {
+  .register-box {
+    flex-flow: column nowrap; 
+    align-items: stretch;
+    gap: 15px;
+  }
+
+  .register-box input {
+    width: 100%; 
+  }
+
+  .register-btn {
+    width: 100%; 
+    border-radius: 50px;
+    padding: 12px 0;
+    font-size: 16px;
+  }
+}
+.image-container {
+  position: relative;
+  display: inline-block;
+  width: 600px; 
+  gap: 10px;
+}
+
+.image-container img {
+  width: 100%;
+  border-radius: 10px; 
+}
+
+.text-overlay {
+  position: absolute;
+  bottom: 60px; 
+  left: 20px;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 5px;
+}
+
+.text-overlay h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.text-overlay p {
+  margin: 5px 0 0;
+  font-size: 16px;
+}
+.login-btn {
+ 
+  background-color: #ffcb04;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-btn:hover {
+  background-color:  #ffcb04;
+}
+.btn{
+margin-right: 15px;
+}
+.login-btn {
+  margin-top: 20px; 
+  color: black;
+}
